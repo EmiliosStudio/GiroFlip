@@ -1,0 +1,6 @@
+{
+  "name": "GiroFlip",
+  "description": "Juego de monopatín donde tu móvil es la tabla: haz giros 360 verticales, encadena rachas y domina 16 trucos sin caer boca abajo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

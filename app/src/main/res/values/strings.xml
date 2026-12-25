@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">GiroFlip</string>
+    <string name="tagline">TU MÓVIL ES LA TABLA</string>
+
+    <!-- Navigation -->
+    <string name="nav_play">Pista</string>
+    <string name="nav_tricks">Trucos</string>
+    <string name="nav_stats">Récords</string>
+
+    <!-- Play Screen HUD -->
+    <string name="score_label">PUNTOS</string>
+    <string name="best_label">RÉCORD</string>
+    <string name="streak_label">RACHA</string>
+    <string name="streak_multiplier">x%1$d</string>
+    <string name="combo_timer_label">COMBO</string>
+    <string name="state_ready_title">¡LISTO PARA EL GIRO!</string>
+    <string name="state_ready_hint">Lanza o gira tu móvil 360° en vertical y atrápalo boca arriba.</string>
+    <string name="state_spinning_title">¡EN EL AIRE!</string>
+    <string name="state_spinning_hint">¡Completa el giro y aterriza boca arriba!</string>
+    <string name="state_sensor_missing">Tu dispositivo no tiene giroscopio. Usa el Modo Seguro para probar todos los trucos.</string>
+    <string name="safety_mode_badge">MODO SEGURO ACTIVO</string>
+    <string name="safety_mode_banner_short">Simulador de trucos sin lanzar el móvil</string>
+    <string name="real_sensor_badge">SENSOR REAL</string>
+    <string name="toggle_sound_desc">Activar o silenciar sonido</string>
+    <string name="toggle_safety_desc">Cambiar entre sensor real y modo seguro</string>
+    <string name="calibrate_desc">Calibrar posición neutra</string>
+    <string name="action_calibrate">Calibrar</string>
+    <string name="action_safety_mode">Modo Seguro</string>
+    <string name="action_real_mode">Sensor Real</string>
+    <string name="action_play_again">JUGAR OTRA VEZ</string>
+    <string name="action_start_run">EMPEZAR SESIÓN</string>
+    <string name="action_trigger_flip">¡TIRAR TRUCO!</string>
+    <string name="bonus_perfect">¡PERFECTO! +%1$d%%</string>
+    <string name="bonus_variety">¡VARIEDAD! +%1$d%%</string>
+    <string name="bonus_new_trick">¡NUEVO TRUCO!</string>
+    <string name="bonus_new_record">¡NUEVO RÉCORD!</string>
+    <string name="axis_pitch">VERT</string>
+    <string name="axis_roll">LAT</string>
+    <string name="axis_yaw">PLANO</string>
+    <string name="deg_format">%1$d°</string>
+    <string name="pts_earned">+%1$d PTS</string>
+    <string name="face_up_status">BOCA ARRIBA</string>
+    <string name="face_down_status">BOCA ABAJO</string>
+    <string name="last_trick_prefix">Último:</string>
+    <string name="hold_or_flip_chip">Giro actual</string>
+    <string name="safe_sim_section_title">Simular truco (Modo Seguro)</string>
+    <string name="safe_sim_bail_button">Caída boca abajo</string>
+    <string name="safe_sim_random_button">Truco aleatorio</string>
+
+    <!-- Bail / Game Over -->
+    <string name="bail_title">¡PLANCHAZO!</string>
+    <string name="bail_subtitle">El móvil cayó boca abajo</string>
+    <string name="bail_score_summary">Puntuación de la ronda</string>
+    <string name="bail_best_streak">Mejor racha</string>
+    <string name="bail_tricks_landed">Trucos clavados</string>
+    <string name="bail_new_record_banner">¡HAS BATIDO TU RÉCORD!</string>
+
+    <!-- First Launch Safety Tip -->
+    <string name="safety_dialog_title">¡Cuida tu móvil, skater!</string>
+    <string name="safety_dialog_body">Para no romper la pantalla, juega sobre una cama, un sofá o cojines, o gira el móvil con firmeza en la mano. Si cae boca abajo, ¡pierdes la racha!</string>
+    <string name="safety_dialog_confirm">¡ENTENDIDO, A DARLE!</string>
+
+    <!-- Trick Book -->
+    <string name="tricks_title">LIBRO DE TRUCOS</string>
+    <string name="tricks_unlocked_progress">%1$d de %2$d desbloqueados</string>
+    <string name="trick_filter_all">Todos</string>
+    <string name="trick_filter_unlocked">Clavados</string>
+    <string name="trick_filter_locked">Pendientes</string>
+    <string name="trick_landed_count">%1$dx</string>
+    <string name="trick_locked_label">Pendiente</string>
+    <string name="trick_pts_base">%1$d pts</string>
+    <string name="trick_empty_unlocked">Aún no has clavado ningún truco. ¡Pásate por la Pista y gira tu móvil!</string>
+    <string name="trick_empty_locked">¡Eres una leyenda! Ya has dominado todos los trucos.</string>
+
+    <!-- Difficulty -->
+    <string name="diff_basic">BÁSICO</string>
+    <string name="diff_inter">PRO</string>
+    <string name="diff_hard">ÉPICO</string>
+    <string name="diff_legend">LEYENDA</string>
+
+    <!-- Records & Settings -->
+    <string name="stats_title">RÉCORDS Y AJUSTES</string>
+    <string name="stats_best_score">Mejor puntuación</string>
+    <string name="stats_best_streak">Mejor racha</string>
+    <string name="stats_total_tricks">Trucos totales</string>
+    <string name="stats_total_bails">Caídas totales</string>
+    <string name="stats_unlocked_tricks">Trucos dominados</string>
+    <string name="stats_favorite_trick">Truco favorito</string>
+    <string name="stats_no_favorite">Ninguno aún</string>
+    <string name="stats_recent_runs">Últimas rondas</string>
+    <string name="stats_empty_runs">Aún no hay rondas registradas. ¡Haz tu primer giro en la Pista!</string>
+    <string name="stats_run_line">%1$d trucos · racha x%2$d</string>
+    <string name="settings_title">Ajustes</string>
+    <string name="setting_sound">Efectos de sonido</string>
+    <string name="setting_haptics">Vibración háptica</string>
+    <string name="setting_sensitivity">Sensibilidad del giro</string>
+    <string name="sensitivity_low">Baja</string>
+    <string name="sensitivity_medium">Media</string>
+    <string name="sensitivity_high">Alta</string>
+    <string name="setting_reset">Borrar récords</string>
+    <string name="reset_dialog_title">¿Borrar todos los récords?</string>
+    <string name="reset_dialog_body">Se reiniciarán tu puntuación máxima, tus rachas y el progreso del libro de trucos.</string>
+    <string name="reset_dialog_confirm">Borrar</string>
+    <string name="reset_dialog_cancel">Cancelar</string>
+</resources>
